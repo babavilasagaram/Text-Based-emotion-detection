@@ -54,3 +54,19 @@ Build text-based-emotion-detection from the source and install dependencies:
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/babavilasagaram/text-based-emotion-detection
+  
+---
+
+**Next steps for you:**
+1. Create a file named `README.md` in your project root.
+2. Paste this markdown into it.
+3. Replace:
+   - `INSERT-INSTALL-COMMAND-HERE` → your install command (`pip install -r requirements.txt`)
+   - `INSERT-RUN-COMMAND-HERE` → how you run it (`jupyter notebook "text emotion.ipynb"`)
+   - `INSERT-TEST-COMMAND-HERE` → your test command (if any, e.g., `pytest`).
+4. Push to GitHub:
+   ```bash
+   git add README.md
+   git commit -m "Add project README"
+   git push origin main
+
